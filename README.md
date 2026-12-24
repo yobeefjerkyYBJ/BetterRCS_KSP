@@ -7,7 +7,7 @@ For a long time I've been dissatisfied with KSP's RCS thrusters, only really usi
 
 I need to thank WarriorSabe on the Kerbal Community discord server, as they essentially gave me a crash course in the dark arts of ModuleManager. Without them, this mod wouldn't have been possible in the way that it is now.
 
-*This mod is currently __incompatible__ with Realism Overhaul, there is no timeline for a fix to make it work, it is intentionally disabled when RO is detected from v0.1.8 on.*
+*This mod is __now compatible__ with Realism Overhaul, and will no longer intentionally turn off with that mod enabled.*
 
 # -=Known Issues=-
 
@@ -19,10 +19,19 @@ I need to thank WarriorSabe on the Kerbal Community discord server, as they esse
 
 # -=Changelog=-
 
+ [] **v0.2.0 - 12/24/2026** []
+ 
+-Merged fix for RO. // Crediting gyxx-xc for this.
+
+-Merged several per-part fixes from Munkotron.
+
+
  [] **v0.1.9 - 5/26/2026** []
 
 -Implemented config to allow users to selectively disable the mod for specific parts.
+
 -Fixed InternalRCS monoprop engines.
+
 -Added neat new description suffix to indicate what thrusters have BetterRCS support.
 
 (v0.1.9a)
